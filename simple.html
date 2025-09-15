@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Buffer — Header (HTML & CSS)</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9fafb;
+      color: #333;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      background: #fff;
+      border-bottom: 1px solid #e5e7eb;
+      z-index: 40;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: bold;
+      color: #111;
+      text-decoration: none;
+    }
+    nav {
+      display: flex;
+      gap: 10px;
+    }
+    nav a {
+      padding: 8px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+      color: #444;
+      font-size: 14px;
+    }
+    nav a:hover {
+      background: #f3f4f6;
+    }
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .actions a {
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .signin {
+      color: #444;
+    }
+    .get-started {
+      background: #2563eb;
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    .get-started:hover {
+      background: #1d4ed8;
+    }
+    /* Mobile menu */
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+    .menu-toggle svg {
+      width: 24px;
+      height: 24px;
+      stroke: #333;
+    }
+    .mobile-menu {
+      display: none;
+      border-top: 1px solid #e5e7eb;
+      padding: 16px;
+    }
+    .mobile-menu a {
+      display: block;
+      padding: 10px;
+      text-decoration: none;
+      color: #333;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+    .mobile-menu a:hover {
+      background: #f3f4f6;
+    }
+    @media (max-width: 768px) {
+      nav,
+      .actions .signin,
+      .actions .get-started {
+        display: none;
+      }
+      .menu-toggle {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <!-- <a href="#" class="logo"> -->
+        <!-- <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="3" y="3" width="6" height="6" rx="1.5" fill="currentColor"/>
+          <rect x="9" y="3" width="12" height="6" rx="1.5" fill="currentColor" opacity="0.65"/>
+          <rect x="3" y="9" width="12" height="6" rx="1.5" fill="currentColor" opacity="0.35"/>
+        </svg> -->
+        Buffer
+      <!-- </a> -->
+      <nav>
+        <a href="#">Product</a>
+        <a href="#">Pricing</a>
+        <a href="#">Resources</a>
+        <a href="#">Company</a>
+      </nav>
+      <div class="actions">
+        <a href="#" class="signin">Sign in</a>
+        <a href="#" class="get-started">Get started</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+          <svg id="icon-hamburger" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#">Product</a>
+      <a href="#">Pricing</a>
+      <a href="#">Resources</a>
+      <a href="#">Company</a>
+      <a href="#">Sign in</a>
+      <a href="#" class="get-started">Get started</a>
+    </div>
+  </header>
+
+  <main style="max-width: 1200px; margin: 20px auto; padding: 16px;">
+    <h1 style="font-size: 24px; font-weight: bold;">Demo page content</h1>
+    <p style="margin-top: 12px; color: #555;">This is a simple example of a Buffer-style header built with pure HTML & CSS.</p>
+  </main>
+
+  <script>
+    const toggle = document.getElementById('menuToggle');
+    const menu = document.getElementById('mobileMenu');
+    const iconHamburger = document.getElementById('icon-hamburger');
+    const iconClose = document.getElementById('icon-close');
+
+    toggle.addEventListener('click', () => {
+      if (menu.style.display === 'block') {
+        menu.style.display = 'none';
+        iconHamburger.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+      } else {
+        menu.style.display = 'block';
+        iconHamburger.classList.add('hidden');
+        iconClose.classList.remove('hidden');
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Media Workspace</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: black;
+      color: white;
+      text-align: center;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: rgb(0, 0, 0);
+      color: rgb(255, 255, 255);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 30px;
+    }
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    .navbar ul li {
+      display: inline;
+    }
+    .navbar ul li a {
+      text-decoration: none;
+      color: rgb(255, 255, 255);
+      font-weight: bold;
+    }
+    .navbar .buttons button {
+      margin-left: 10px;
+      padding: 5px 15px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: white;
+      color: black;
+      padding: 40px;
+    }
+    .hero input {
+      padding: 10px;
+      width: 250px;
+      border-radius: 20px;
+      border: 1px solid black;
+    }
+    .hero button {
+      padding: 10px 20px;
+      background: limegreen;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      margin-left: 10px;
+      cursor: pointer;
+    }
+
+    /* Stats Section */
+    .stats {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin: 20px 0;
+    }
+    .stat-box {
+      border: 1px solid white;
+      padding: 20px;
+      width: 200px;
+    }
+
+    /* Content Sections */
+    .section {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 40px;
+      border-radius: 15px;
+      margin: 20px auto;
+      width: 80%;
+    }
+    .section img {
+      width: 200px;
+    }
+    .section button {
+      padding: 10px 20px;
+      background: black;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+    .purple {
+      background: purple;
+    }
+    .orange {
+      background: orange;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <h2>UZAIR</h2>
+    <ul>
+      <li><a href="#">FEATURES</a></li>
+      <li><a href="#">CHANNELS</a></li>
+      <li><a href="#">RESOUCE</a></li>
+      <li><a href="#">PRICE</a></li>
+    </ul>
+    <div class="buttons">
+      <button>Log in</button>
+      <button>Get start now</button>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <h1>YOUR SOCIAL MEDIA <br> WORKSPACE</h1>
+    <input type="email" placeholder="Enter your email...">
+    <button>GET STARTED NOW</button>
+    <!-- <div>
+      <p>Trusted by over 10,000+ customers worldwide</p>
+      <img src="https://via.placeholder.com/150x50" alt="Customer Logos">
+    </div> -->
+  </div>
+
+  <!-- Stats -->
+  <div class="stats">
+    <div class="stat-box">
+      <h3>123,654</h3>
+      <p>Active Users</p>
+    </div>
+    <div class="stat-box">
+      <h3>123,654</h3>
+      <p>Post Published last month</p>
+    </div>
+    <div class="stat-box">
+      <h3>12</h3>
+      <p>Social Platforms Supported</p>
+    </div>
+  </div>
+
+  <!-- Publish Section -->
+  <div class="section purple">
+    <div>
+      <h2>Publish</h2>
+      <p>The most complete set of publishing integrations, ever</p>
+      <button>LEARN MORE</button>
+    </div>
+    <img src="https://via.placeholder.com/200" alt="Publish Image">
+  </div>
+
+  <!-- Create Section -->
+  <div class="section orange">
+    <div>
+      <h2>CREATE</h2>
+      <p>The most complete set of publishing integrations, ever</p>
+      <button>LEARN MORE</button>
+    </div>
+    <img src="https://via.placeholder.com/200" alt="Create Image">
+  </div>
+
+</body>
+</html>

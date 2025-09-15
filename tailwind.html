@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Buffer — Header (Tailwind)</title>
+  <!-- Tailwind Play CDN for quick prototyping -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Small helpers to mimic Buffer subtle styles */
+    .backdrop-blur { backdrop-filter: blur(6px); }
+  </style>
+</head>
+<body class="antialiased text-gray-800 bg-gray-50">
+
+  <!-- HEADER -->
+  <header class="w-full bg-white/95 backdrop-blur sticky top-0 z-40 border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+
+        <!-- Left: Logo -->
+        <div class="flex items-center gap-6">
+          <a href="#" class="flex items-center gap-3">
+            <!-- simple Buffer-esque logo -->
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="3" y="3" width="6" height="6" rx="1.5" fill="currentColor"/>
+              <rect x="9" y="3" width="12" height="6" rx="1.5" fill="currentColor" opacity="0.65"/>
+              <rect x="3" y="9" width="12" height="6" rx="1.5" fill="currentColor" opacity="0.35"/>
+            </svg>
+            <span class="sr-only">Buffer</span>
+            <span class="hidden sm:inline-block font-semibold text-gray-900">Buffer</span>
+          </a>
+
+          <!-- Desktop nav -->
+          <nav class="hidden md:flex items-center gap-1 text-sm font-medium text-gray-700">
+            <a href="#" class="px-3 py-2 rounded-md hover:bg-gray-100">Product</a>
+            <a href="#" class="px-3 py-2 rounded-md hover:bg-gray-100">Pricing</a>
+            <a href="#" class="px-3 py-2 rounded-md hover:bg-gray-100">Resources</a>
+            <a href="#" class="px-3 py-2 rounded-md hover:bg-gray-100">Company</a>
+          </nav>
+        </div>
+
+        <!-- Right: actions -->
+        <div class="flex items-center gap-3">
+          <div class="hidden md:flex items-center gap-3">
+            <a href="#" class="text-sm font-medium text-gray-600 hover:text-gray-800">Sign in</a>
+            <a href="#" class="inline-flex items-center px-4 py-2 rounded-md bg-blue-600 text-white text-sm font-semibold shadow-sm hover:bg-blue-700">Get started</a>
+          </div>
+
+          <!-- Mobile: Hamburger -->
+          <div class="md:hidden">
+            <button id="mobile-menu-button" aria-expanded="false" aria-label="Open menu" class="inline-flex items-center justify-center p-2 rounded-md hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">
+              <svg id="icon-hamburger" class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+              <svg id="icon-close" class="h-6 w-6 hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile menu panel -->
+    <div id="mobile-menu" class="md:hidden border-t border-gray-100 hidden">
+      <div class="px-4 pt-4 pb-6 space-y-3">
+        <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-800 hover:bg-gray-50">Product</a>
+        <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-800 hover:bg-gray-50">Pricing</a>
+        <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-800 hover:bg-gray-50">Resources</a>
+        <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-800 hover:bg-gray-50">Company</a>
+
+        <div class="pt-2 border-t border-gray-100">
+          <a href="#" class="block px-3 py-2 text-base font-medium text-gray-700">Sign in</a>
+          <a href="#" class="mt-2 block px-3 py-2 rounded-md text-base font-semibold text-white bg-blue-600 hover:bg-blue-700 text-center">Get started</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page content placeholder -->
+  <main class="max-w-7xl mx-auto p-6">
+    <h1 class="text-2xl font-bold">Demo page content</h1>
+    <p class="mt-4 text-gray-600">This is a minimal example of a Buffer-style header built with Tailwind CSS. Resize the window to see the responsive behavior.</p>
+  </main>
+
+  <script>
+    // Mobile menu toggle
+    const btn = document.getElementById('mobile-menu-button');
+    const menu = document.getElementById('mobile-menu');
+    const iconHamburger = document.getElementById('icon-hamburger');
+    const iconClose = document.getElementById('icon-close');
+
+    btn.addEventListener('click', () => {
+      const open = menu.classList.toggle('hidden');
+      // menu.classList.toggle('hidden') returns true when hidden, but we want aria-expanded
+      const isOpen = !menu.classList.contains('hidden');
+      btn.setAttribute('aria-expanded', String(isOpen));
+      iconHamburger.classList.toggle('hidden');
+      iconClose.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>

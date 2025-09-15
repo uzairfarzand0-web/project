@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: rgb(255, 255, 255);
+            color: black;
+            text-align: center;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: aliceblue;
+            color: brown;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 30px;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .navbar ul li {
+            display: inline;
+        }
+
+        .navbar ul li a {
+            text-decoration: none;
+            color: brown;
+            font-weight: bold;
+        }
+
+        .navbar .buttons button {
+            margin-left: 10px;
+            padding: 5px 15px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .navbar .buttons button:hover {
+            background-color: rgb(255, 192, 203);
+            color: white;
+        }
+
+        .hero {
+            background: white;
+            color: black;
+            padding: 40px;
+        }
+
+        .hero input {
+            padding: 10px;
+            width: 250px;
+            border-radius: 20px;
+            border: 1px solid black;
+        }
+
+        .hero button {
+            padding: 10px 20px;
+            background: limegreen;
+            color: white;
+            border: none;
+            border-radius: 20px;
+            margin-left: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- navbar -->
+    <div class="navbar">
+        <h2>BUFFER</h2>
+        <ul>
+            <li><a href="#">FEATURES</a>&darr;</li>
+            <li><a href="#">CHANNELS</a></li>
+            <li><a href="#">RESOUCE</a></li>
+            <li><a href="#">PRICE</a></li>
+        </ul>
+        <div class="buttons">
+            <button>login</button>
+            <button>Get start now</button>
+        </div>
+    </div>
+    <!-- hero section -->
+    <div class="hero">
+        <h1>YOUR SOCIAL MEDIA <br>WORKSPACE</h1>
+        <input type="enail" placeholder="Enter your email">
+        <button>Get started now</button>
+    </div>
+
+</body>
+
+</html>
